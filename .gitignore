@@ -1,0 +1,4 @@
+echo "node_modules/" > .gitignore
+echo "*.sql" >> .gitignore
+echo "error_log" >> .gitignore
+echo ".vscode/" >> .gitignore

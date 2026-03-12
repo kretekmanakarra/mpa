@@ -1,0 +1,25 @@
+DirectoryIndex index.php
+
+# Redirect all non-file, non-directory requests to router.php for centralized routing.
+# This allows clean URLs while maintaining compatibility with legacy entry points.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Serve existing non-PHP files and directories directly.
+  # This allows assets (CSS/JS/images) to be served normally while PHP requests
+  # are routed through router.php for a single point of entry.
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteCond %{REQUEST_URI} !\.php$ [NC]
+  RewriteRule ^ - [L]
+
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Avoid rewriting the router itself.
+  RewriteRule ^router\.php$ - [L]
+
+  # Route everything else through router.php
+  RewriteRule ^ router.php [L,QSA]
+</IfModule>

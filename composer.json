@@ -1,0 +1,6 @@
+{
+    "require": {
+        "vlucas/phpdotenv": "^4.3",
+        "guzzlehttp/guzzle": "^6.5"
+    }
+}

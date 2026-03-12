@@ -1,0 +1,243 @@
+[04-Mar-2026 19:20:20 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/cat/config.php on line 8
+[04-Mar-2026 19:36:10 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:36:12 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:36:19 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:36:19 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:38:42 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:38:42 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:40:16 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:52:22 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:53:35 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:55:09 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:57:07 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:57:07 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 19:59:50 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:00:25 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:00:26 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:03:31 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:04:12 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:04:22 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:05:56 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:05:59 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/config.php on line 8
+[04-Mar-2026 20:07:06 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'mpan1697_cat_simulation'@'localhost' to database 'mpan1697_cat_simulation' in /home/mpan1697/public_html/config.php on line 15
+[04-Mar-2026 20:07:08 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'mpan1697_cat_simulation'@'localhost' to database 'mpan1697_cat_simulation' in /home/mpan1697/public_html/config.php on line 15
+[04-Mar-2026 20:08:16 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'mpan1697_cat_simulation'@'localhost' to database 'mpan1697_cat_simulation' in /home/mpan1697/public_html/config.php on line 15
+[04-Mar-2026 20:09:32 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'mpan1697_cat_simulation'@'localhost' to database 'mpan1697_cat_simulation' in /home/mpan1697/public_html/config.php on line 15
+[04-Mar-2026 20:09:32 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1044): Access denied for user 'mpan1697_cat_simulation'@'localhost' to database 'mpan1697_cat_simulation' in /home/mpan1697/public_html/config.php on line 15
+[04-Mar-2026 20:16:39 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/kategori_polri_integrated.php on line 16
+[04-Mar-2026 20:18:02 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/halaman_pengetahuan_umum.php on line 18
+[04-Mar-2026 20:18:08 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/halaman_pengetahuan_umum.php on line 18
+[04-Mar-2026 20:18:08 Asia/Jakarta] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/mpan1697/public_html/halaman_pengetahuan_umum.php on line 24
+[04-Mar-2026 20:31:38 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/mode_belajar_kemampuan_analitik.php on line 5
+[04-Mar-2026 20:32:27 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/mode_belajar_tka.php on line 5
+[04-Mar-2026 22:22:38 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/kontrol_tryout.php on line 14
+[04-Mar-2026 22:23:49 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/kontrol_tryout.php on line 14
+[04-Mar-2026 22:23:52 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/kontrol_tryout.php on line 14
+[04-Mar-2026 22:23:53 Asia/Jakarta] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'mpan1697_cat_simulation'@'localhost' (using password: NO) in /home/mpan1697/public_html/kontrol_tryout.php on line 14
+[04-Mar-2026 23:27:07 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:09 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:20 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:26 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:29 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:32 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:35 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:38 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:41 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:44 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:47 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:50 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:53 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:27:56 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:04 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:07 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:10 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:13 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:16 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:19 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:22 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:25 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:28 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:31 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:34 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:37 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:40 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:43 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:46 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:53 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:56 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:28:59 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:02 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:05 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:08 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:11 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:14 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:20 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:26 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:34 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:37 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:41 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:43 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:46 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:48 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:55 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:57 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:29:59 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:02 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:04 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:06 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:14 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:16 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:16 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:19 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:19 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:21 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:21 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:25 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:27 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:33 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:33 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:35 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:36 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:37 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:39 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:39 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:42 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:42 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:44 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:45 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:46 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:48 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:48 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:55 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:55 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:30:58 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:30:58 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:00 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:00 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:02 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:03 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:04 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:06 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:06 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:08 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:09 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:10 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:12 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:13 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:15 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:15 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:18 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:19 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:21 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:21 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:24 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:25 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:27 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:28 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:30 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:30 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:32 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:33 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:34 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:36 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:36 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:38 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:39 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:40 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:42 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:43 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:45 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:45 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:47 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:48 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:49 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:56 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:57 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:31:59 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:31:59 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:02 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:02 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:05 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:05 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:08 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:08 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:11 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:11 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:14 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:14 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:20 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:20 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:26 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:26 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:29 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:29 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:32 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:32 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:35 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:35 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:38 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:38 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:41 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:41 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:44 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:44 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:47 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:47 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:50 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:32:51 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 28
+[04-Mar-2026 23:32:59 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:33:02 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:33:05 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:33:08 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[04-Mar-2026 23:33:10 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/api_battle.php on line 21
+[05-Mar-2026 00:07:29 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/cctv.php on line 7
+[05-Mar-2026 00:08:28 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/cctv.php on line 7
+[05-Mar-2026 00:08:47 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/cctv.php on line 7
+[05-Mar-2026 00:10:20 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/cctv.php on line 7
+[05-Mar-2026 00:10:23 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home/mpan1697/public_html/cctv.php on line 7
+[05-Mar-2026 01:06:34 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 01:20:06 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 01:21:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/mpan1697/public_html/dashboard_casis.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/mpan1697/public_html/dashboard_casis.php on line 53
+[05-Mar-2026 01:21:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/mpan1697/public_html/dashboard_casis.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/mpan1697/public_html/dashboard_casis.php on line 53
+[05-Mar-2026 01:21:45 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/mpan1697/public_html/dashboard_casis.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/mpan1697/public_html/dashboard_casis.php on line 53
+[05-Mar-2026 01:21:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in /home/mpan1697/public_html/dashboard_casis.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/mpan1697/public_html/dashboard_casis.php on line 53
+[05-Mar-2026 01:31:46 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 01:43:27 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 01:59:13 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 02:09:55 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 02:23:11 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/mpan1697/public_html/simpan_hasil.php on line 12
+[05-Mar-2026 07:44:51 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:44:51 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:44:51 Asia/Jakarta] PHP Warning:  include(): Failed opening 'modals_battle.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:44:58 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:44:58 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:44:58 Asia/Jakarta] PHP Warning:  include(): Failed opening 'modals_battle.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:45:22 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:45:22 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:45:22 Asia/Jakarta] PHP Warning:  include(): Failed opening 'modals_battle.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:45:38 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:45:38 Asia/Jakarta] PHP Warning:  include(modals_battle.php): failed to open stream: No such file or directory in /home/mpan1697/public_html/menu_battle.php on line 116
+[05-Mar-2026 07:45:38 Asia/Jakarta] PHP Warning:  include(): Failed opening 'modals_battle.php' for inclusion (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/mpan1697/public_html/menu_battle.php on line 116
