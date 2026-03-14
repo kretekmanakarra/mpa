@@ -1,4 +1,13 @@
 echo "node_modules/" > .gitignore
 echo "*.sql" >> .gitignore
 echo "error_log" >> .gitignore
-echo ".vscode/" >> .gitignore
+echo ".vscode/" >> .gitignorempa_project.zip
+mpa_fix.zip
+*.exe
+*.dll
+php/
+.idx/
+mpa_project.zip
+mpa_fix.zip
+php/
+node_modules/
